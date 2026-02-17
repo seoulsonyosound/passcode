@@ -1,0 +1,69 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-family: 'Courier New', monospace;
+    margin: 0;
+    padding: 20px;
+}
+
+.keypadContainer {
+  display: flex;
+  flex-wrap: wrap;
+  width: 500px;
+  padding: 40px;
+  background-color: #292929;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.displayScreen {
+  display: flex;
+  flex: 0 1 100%;
+  justify-content: flex-end;
+  border: 3px solid #13743b;
+  height: 100px;
+  font-size: 2.5em;
+  align-items: center;
+  padding: 0 20px;
+  background: #073f1c;
+  color: #EDEDCE;
+  font-weight: bold;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  font-family: 'Courier New', monospace;
+}
+
+.buttonGrid {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 0 1 100%;
+  gap: 12px;
+}
+
+.keypadButton {
+  display: flex;
+  flex: 0 1 calc(33.33% - 8px);
+  font-size: 1.8em;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  background-color: #000000;
+  color: #EDEDCE;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Courier New', monospace;
+}
+
+.keypadButton:hover {
+  background-color: #818181;
+  color: #EDEDCE;
+  transform: scale(1.05);
+}
+
+.keypadButton:active {
+  transform: scale(0.98);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
